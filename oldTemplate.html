@@ -1,0 +1,951 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>YASREF Notification</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        font-size: 16px;
+        line-height: 1.5;
+        color: #53565a;
+        padding: 20px;
+        font-weight: 549;
+      }
+
+      p {
+        margin-bottom: 1em;
+      }
+    </style>
+  </head>
+
+  <body style="margin: 0; padding: 0; background-color: #f2f2f2">
+    <table
+      width="100%"
+      cellpadding="0"
+      cellspacing="0"
+      style="background-color: #f2f2f2; padding: 20px 0"
+    >
+      <tr>
+        <td align="center">
+          <table
+            width="700"
+            cellpadding="0"
+            cellspacing="0"
+            style="background-color: #ffffff; border: 1px solid #ccc"
+          >
+            <!--Title Section -->
+            <tr>
+              <td align="center" style="padding: 20px">
+                <!-- Logo -->
+                <header
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    margin-bottom: 30px;
+                    height: 60px;
+                    padding: 0 10px;
+                    box-sizing: border-box;
+                    flex-wrap: nowrap;
+                  "
+                >
+                  <div
+                    style="
+                      font-family:
+                        &quot;Segoe UI&quot;, Tahoma,
+                        &quot;Helvetica Neue&quot;, Arial, sans-serif;
+                      font-size: 0.7em;
+                      color: gray;
+                      flex: 1;
+                      min-width: 0;
+                      margin-right: 10px;
+                      display: flex;
+                      align-items: center;
+                      height: 100%;
+                      white-space: normal;
+                      word-break: break-word;
+                    "
+                  >
+                    Refining responsibly, It’s our world too. | التكرير
+                    بمسؤولية, فهو عالمنا أيضا
+                  </div>
+                  <div
+                    style="
+                      flex: 0 0 auto;
+                      display: flex;
+                      align-items: center;
+                      justify-content: flex-end;
+                      height: 100%;
+                    "
+                  >
+                    <img
+                      src="https://schinternalstorage.blob.core.windows.net/schsupplier/yasref-dev/login-images/dev/YASREF%20LOGOArtboard%201@4x.png"
+                      alt="YASREF Logo"
+                      style="
+                        height: 100%;
+                        max-width: 120px;
+                        object-fit: contain;
+                        display: block;
+                      "
+                    />
+                  </div>
+                </header>
+                <!-- Title -->
+                {{#if title}}
+                <h1
+                  style="
+                    color: #60bd00;
+                    font-size: 34px;
+                    margin: 20px 0 0;
+                    font-weight: bold;
+                  "
+                >
+                  {{title}}
+                </h1>
+                {{/if}} {{#if title1}}
+                <h1
+                  style="
+                    color: #0066cc;
+                    font-size: 34px;
+                    margin: 20px 0 0;
+                    font-weight: bold;
+                  "
+                >
+                  {{title1}}
+                </h1>
+                {{/if}}
+              </td>
+            </tr>
+
+            <!-- Email Body Section -->
+            <tr>
+              <td
+                style="padding: 0 40px 20px; font-size: 16px; font-weight: 549"
+              >
+                <strong>
+                  <p>Dear {{userName}},</p>
+                </strong>
+                {{#if Greetings}}
+                <strong>
+                  <p>{{Greetings}}</p>
+                </strong>
+                {{/if}} {{#if emailBody1 }}
+                <p>
+                  {{emailBody1}}{{#if strongVlaue1}}<strong>
+                    {{strongVlaue1}}</strong
+                  >{{/if}} {{#if emailBody1_1}}{{emailBody1_1}}{{/if}} {{#if
+                  strongVlaue1_1}} <strong> {{strongVlaue1_1}}</strong>{{/if}}
+                  {{#if emailBody1_2}}{{emailBody1_2}}{{/if}} {{#if
+                  strongVlaue1_3}} <strong> {{strongVlaue1_3}}</strong>{{/if}}
+                  {{#if emailBody1_3}}{{emailBody1_3}}{{/if}} {{#if
+                  strongVlaue1_4}} <strong> {{strongVlaue1_4}}</strong>{{/if}}
+                  {{#if emailBody1_4}}{{emailBody1_4}}{{/if}} {{#if
+                  strongVlaue1_5}} <strong> {{strongVlaue1_5}}</strong>{{/if}}
+                  {{#if emailBody1_5}}{{emailBody1_5}}{{/if}}
+                </p>
+                {{/if}} {{#if heading }}
+                <p style="color: #0066cc; font-weight: bold; font-size: 16px">
+                  {{heading}}
+                </p>
+                {{/if}} {{#if emailBody2 }}
+                <p>
+                  {{emailBody2}}{{#if strongVlaue2}}<strong>
+                    {{strongVlaue2}}</strong
+                  >{{/if}} {{#if emailBody2_1}} {{emailBody2_1}}{{/if}} {{#if
+                  strongVlaue2_1}}<strong> {{strongVlaue2_1}}</strong>{{/if}}
+                  {{#if emailBody2_2}}{{emailBody2_2}}{{/if}} {{#if
+                  strongVlaue2_2}}<strong> {{strongVlaue2_2}}</strong>{{/if}}
+                  {{#if emailBody2_3}}{{emailBody2_3}}{{/if}} {{#if
+                  strongVlaue2_3}}<strong> {{strongVlaue2_3}}</strong>{{/if}}
+                  {{#if emailBody2_4}}{{emailBody2_4}}{{/if}} {{#if
+                  strongVlaue2_4}}<strong> {{strongVlaue2_4}}</strong>{{/if}}
+                  {{#if emailBody2_5}}{{emailBody2_5}}{{/if}} {{#if
+                  strongVlaue2_5}}<strong> {{strongVlaue2_5}}</strong>{{/if}}
+                </p>
+                {{/if}} {{#if emailBody3 }}
+                <p>
+                  {{emailBody3}}{{#if strongVlaue3}}<strong>
+                    {{strongVlaue3}}</strong
+                  >{{/if}} {{#if emailBody3_1}}{{emailBody3_1}}{{/if}} {{#if
+                  strongVlaue3_1}}<strong> {{strongVlaue3_1}}</strong>{{/if}}
+                  {{#if emailBody3_2}}{{emailBody3_2}}{{/if}} {{#if
+                  strongVlaue3_2}}<strong> {{strongVlaue3_2}}</strong>{{/if}}
+                  {{#if emailBody3_3}}{{emailBody3_3}}{{/if}} {{#if
+                  strongVlaue3_3}}<strong> {{strongVlaue3_3}}</strong>{{/if}}
+                  {{#if emailBody3_4}}{{emailBody3_4}}{{/if}} {{#if
+                  strongVlaue3_4}}<strong> {{strongVlaue3_4}}</strong>{{/if}}
+                  {{#if emailBody3_5}}{{emailBody3_5}}{{/if}} {{#if
+                  strongVlaue3_5}}<strong> {{strongVlaue3_5}}</strong>{{/if}}
+                </p>
+                {{/if}} {{#if emailBody4 }}
+                <p>
+                  {{emailBody4}}{{#if strongVlaue4}}<strong>
+                    {{strongVlaue4}}</strong
+                  >{{/if}} {{#if emailBody4_1}}{{emailBody4_1}}{{/if}} {{#if
+                  strongVlaue4_1}}<strong> {{strongVlaue4_1}}</strong
+                  >{{/if}}{{#if emailBody4_2}}{{emailBody4_2}}{{/if}} {{#if
+                  emailBody4_3}}{{emailBody4_3}}{{/if}} {{#if
+                  strongVlaue4_3}}<strong> {{strongVlaue4_3}}</strong>{{/if}}
+                  {{#if emailBody4_4}}{{emailBody4_4}}{{/if}} {{#if
+                  strongVlaue4_4}}<strong> {{strongVlaue4_4}}</strong>{{/if}}
+                  {{#if emailBody4_5}}{{emailBody4_5}}{{/if}} {{#if
+                  strongVlaue4_5}}<strong> {{strongVlaue4_5}}</strong>{{/if}}
+                </p>
+                {{/if}} {{#if heading1 }}
+                <p style="color: #0066cc; font-weight: bold; font-size: 16px">
+                  {{heading1}}
+                </p>
+                {{/if}} {{#if emailBody5 }}
+                <p>
+                  {{emailBody5}}{{#if strongVlaue5}}<strong>
+                    {{strongVlaue5}}</strong
+                  >{{/if}} {{#if emailBody5_1}}{{emailBody5_1}}{{/if}}{{#if
+                  strongVlaue5_1}}<strong> {{strongVlaue5_1}}</strong
+                  >{{/if}}{{#if emailBody5_2}}{{emailBody5_2}}{{/if}} {{#if
+                  strongVlaue5_2}}<strong> {{strongVlaue5_2}}</strong>{{/if}}
+                  {{#if emailBody5_3}}{{emailBody5_3}}{{/if}} {{#if
+                  strongVlaue5_3}}<strong> {{strongVlaue5_3}}</strong>{{/if}}
+                  {{#if emailBody5_4}}{{emailBody5_4}}{{/if}} {{#if
+                  strongVlaue5_4}}<strong> {{strongVlaue5_4}}</strong>{{/if}}
+                  {{#if emailBody5_5}}{{emailBody5_5}}{{/if}} {{#if
+                  strongVlaue5_5}}<strong> {{strongVlaue5_5}}</strong>{{/if}}
+                </p>
+                {{/if}} {{#if tableHeaders}}
+                <table
+                  style="
+                    table-layout: fixed;
+                    width: 100%;
+                    margin-top: 10px;
+                    font-size: 16px;
+                    font-weight: bold;
+                    border-collapse: collapse;
+                    border: 1px solid #ddd;
+                  "
+                >
+                  <thead>
+                    <tr style="background-color: #f8f8f8">
+                      {{#each tableHeaders}}
+                      <th
+                        style="
+                          padding: 10px;
+
+                          text-align: center;
+
+                          word-wrap: break-word;
+                        "
+                      >
+                        {{this}}
+                      </th>
+                      {{/each}}
+                    </tr>
+                  </thead>
+
+                  <tbody>
+                    {{#if tableRows.length}} {{#each tableRows}}
+                    <tr style="border: 1px solid #ddd">
+                      {{#each this}}
+                      <td
+                        style="
+                          padding: 10px;
+
+                          text-align: left;
+                          color: #0066cc;
+                          word-wrap: break-word;
+                        "
+                      >
+                        {{this}}
+                      </td>
+                      {{/each}}
+                    </tr>
+                    {{/each}} {{else}} {{/if}}
+                  </tbody>
+                </table>
+                <br />
+                {{/if}} {{#if userguide7}}
+                <a
+                  href="{{userguide7}}"
+                  target="_blank"
+                  style="
+                    display: flex;
+                    align-items: center;
+                    padding: 8px 12px;
+                    background-color: #f8f8f8;
+                    font-weight: bold;
+                    text-decoration: none;
+
+                    color: #53565a;
+
+                    border-radius: 3px;
+                  "
+                >
+                  <img
+                    src="https://schinternalstorage.blob.core.windows.net/schsupplier/yasref-dev/templates/vendor-management/dev/user-guide-icon.png"
+                    alt="Guide Icon"
+                    width="24"
+                    style="margin-right: 10px"
+                  />
+                  <span>{{userGuideText7}}</span> </a
+                >{{/if}} {{#if heading2 }}
+                <p style="color: #0066cc; font-weight: bold; font-size: 16px">
+                  {{heading2}}
+                </p>
+                {{/if}} {{#if emailBody6 }}
+                <p>
+                  {{emailBody6}}{{#if strongVlaue6}}<strong>
+                    {{strongVlaue6}}</strong
+                  >{{/if}} {{#if emailBody6_1}}{{emailBody6_1}}{{/if}} {{#if
+                  strongVlaue6_1}}<strong> {{strongVlaue6_1}}</strong
+                  >{{/if}}{{#if emailBody6_2}}{{emailBody6_2}}{{/if}} {{#if
+                  emailBody6_3}}{{emailBody6_3}}{{/if}} {{#if
+                  strongVlaue6_3}}<strong> {{strongVlaue6_3}}</strong>{{/if}}
+                  {{#if emailBody6_4}}{{emailBody6_4}}{{/if}} {{#if
+                  strongVlaue6_4}}<strong> {{strongVlaue6_4}}</strong>{{/if}}
+                  {{#if emailBody6_5}}{{emailBody6_5}}{{/if}} {{#if
+                  strongVlaue6_5}}<strong> {{strongVlaue6_5}}</strong>{{/if}}
+                </p>
+                {{/if}}
+
+                <!-- Table Heading -->
+                <p style="color: #0066cc; font-weight: bold; font-size: 16px">
+                  {{tableHeader}}
+                </p>
+
+                <!-- Table -->
+                <table
+                  width="100%"
+                  cellpadding="10"
+                  cellspacing="0"
+                  style="
+                    border-collapse: collapse;
+                    font-size: 16px;
+                    font-weight: bold;
+                    border: 1px solid #ddd;
+                  "
+                >
+                  <tr>
+                    {{#if tableColumnName}}
+                    <td width="30%" style="border-bottom: 1px solid #ddd">
+                      <strong>{{tableColumnName}}</strong>
+                    </td>
+                    {{/if}} {{#if tableColumnValue}}
+                    <td>
+                      <strong>{{tableColumnValue}}</strong>
+                    </td>
+                    {{/if}}
+                  </tr>
+                  <tr style="background-color: #f8f8f8">
+                    {{#if tableColumnName1}}
+                    <td width="30%" style="border-bottom: 1px solid #ddd">
+                      {{tableColumnName1}}
+                    </td>
+                    {{/if}} {{#if tableColumnValue1}}
+                    <td
+                      style="
+                        color: #0066cc;
+                        font-weight: bold;
+                        border-bottom: 1px solid #ddd;
+                      "
+                    >
+                      {{tableColumnValue1}}
+                    </td>
+                    {{/if}}
+                  </tr>
+                  <tr>
+                    {{#if tableColumnName2}}
+                    <td style="border-bottom: 1px solid #ddd">
+                      {{tableColumnName2}}
+                    </td>
+                    {{/if}} {{#if tableColumnValue2}}
+                    <td
+                      style="
+                        color: #0066cc;
+                        font-weight: bold;
+                        border-bottom: 1px solid #ddd;
+                      "
+                    >
+                      {{tableColumnValue2}}
+                    </td>
+                    {{/if}}
+                  </tr>
+                  <tr style="background-color: #f8f8f8">
+                    {{#if tableColumnName3}}
+                    <td style="border-bottom: 1px solid #ddd">
+                      {{tableColumnName3}}
+                    </td>
+                    {{/if}} {{#if tableColumnValue3}}
+                    <td
+                      style="
+                        color: #0066cc;
+                        font-weight: bold;
+                        border-bottom: 1px solid #ddd;
+                      "
+                    >
+                      {{tableColumnValue3}}
+                    </td>
+                    {{/if}}
+                  </tr>
+                  <tr>
+                    {{#if tableColumnName4}}
+                    <td style="border-bottom: 1px solid #ddd">
+                      {{tableColumnName4}}
+                    </td>
+                    {{/if}} {{#if tableColumnValue4}}
+                    <td
+                      style="
+                        color: #0066cc;
+                        font-weight: bold;
+                        border-bottom: 1px solid #ddd;
+                      "
+                    >
+                      {{tableColumnValue4}}
+                    </td>
+                    {{/if}}
+                  </tr>
+                  <tr style="background-color: #f8f8f8">
+                    {{#if tableColumnName5}}
+                    <td style="border-bottom: 1px solid #ddd">
+                      {{tableColumnName5}}
+                    </td>
+                    {{/if}} {{#if tableColumnValue5}}
+                    <td
+                      style="
+                        color: #0066cc;
+                        font-weight: bold;
+                        border-bottom: 1px solid #ddd;
+                      "
+                    >
+                      {{tableColumnValue5}}
+                    </td>
+                    {{/if}}
+                  </tr>
+                  <tr>
+                    {{#if tableColumnName6}}
+                    <td style="border-bottom: 1px solid #ddd">
+                      {{tableColumnName6}}
+                    </td>
+                    {{/if}} {{#if tableColumnValue6}}
+                    <td
+                      style="
+                        color: #0066cc;
+                        font-weight: bold;
+                        border-bottom: 1px solid #ddd;
+                      "
+                    >
+                      {{tableColumnValue6}}
+                    </td>
+                    {{/if}}
+                  </tr>
+                  <tr style="background-color: #f8f8f8">
+                    {{#if tableColumnName7}}
+                    <td style="border-bottom: 1px solid #ddd">
+                      {{tableColumnName7}}
+                    </td>
+                    {{/if}} {{#if tableColumnValue7}}
+                    <td
+                      style="
+                        color: #0066cc;
+                        font-weight: bold;
+                        border-bottom: 1px solid #ddd;
+                      "
+                    >
+                      {{tableColumnValue7}}
+                    </td>
+                    {{/if}}
+                  </tr>
+                  <tr>
+                    {{#if tableColumnName8}}
+                    <td style="border-bottom: 1px solid #ddd">
+                      {{tableColumnName8}}
+                    </td>
+                    {{/if}} {{#if tableColumnValue8}}
+                    <td
+                      style="
+                        color: #0066cc;
+                        font-weight: bold;
+                        border-bottom: 1px solid #ddd;
+                      "
+                    >
+                      {{tableColumnValue8}}
+                    </td>
+                    {{/if}}
+                  </tr>
+                  <tr style="background-color: #f8f8f8">
+                    {{#if tableColumnName9}}
+                    <td style="border-bottom: 1px solid #ddd">
+                      {{tableColumnName9}}
+                    </td>
+                    {{/if}} {{#if tableColumnValue9}}
+                    <td
+                      style="
+                        color: #0066cc;
+                        font-weight: bold;
+                        border-bottom: 1px solid #ddd;
+                      "
+                    >
+                      {{tableColumnValue9}}
+                    </td>
+                    {{/if}}
+                  </tr>
+                  <tr>
+                    {{#if tableColumnName10}}
+                    <td style="border-bottom: 1px solid #ddd">
+                      {{tableColumnName10}}
+                    </td>
+                    {{/if}} {{#if tableColumnValue10}}
+                    <td
+                      style="
+                        color: #0066cc;
+                        font-weight: bold;
+                        border-bottom: 1px solid #ddd;
+                      "
+                    >
+                      {{tableColumnValue10}}
+                    </td>
+                    {{/if}}
+                  </tr>
+                  <tr>
+                    {{#if tableColumnNameLink}}
+                    <td style="border-bottom: 1px solid #ddd">
+                      {{tableColumnNameLink}}
+                    </td>
+                    {{/if}} {{#if redirectLink}}
+                    <td
+                      style="
+                        color: #0066cc;
+                        font-weight: bold;
+                        border-bottom: 1px solid #ddd;
+                      "
+                    >
+                      <p>
+                        <a href="{{redirectLink}}" target="_blank"
+                          >Click here to access the system</a
+                        >
+                      </p>
+                    </td>
+                    {{/if}}
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- User Guide -->
+
+            <tr>
+              <td align="center" style="padding: 0px 50px">
+                <table cellpadding="0" cellspacing="0" border="0" width="375">
+                  <tr>
+                    {{#if userguideval}}
+                    <td style="width: 50%; padding: 5px">
+                      <a
+                        href="{{userguideval}}"
+                        target="_blank"
+                        style="
+                          display: flex;
+                          align-items: center;
+                          padding: 10px 12px;
+                          background-color: #f8f8f8;
+                          font-weight: bold;
+                          text-decoration: none;
+                          text-align: center;
+                          color: #53565a;
+                          margin-left: 12px;
+                          margin-right: -11px;
+                          font-size: 14px;
+                          border-radius: 3px;
+                        "
+                      >
+                        <img
+                          src="https://schinternalstorage.blob.core.windows.net/schsupplier/yasref-dev/templates/vendor-management/dev/user-guide-icon.png"
+                          alt="Guide Icon"
+                          width="24"
+                          style="margin-right: 10px"
+                        />
+                        <span>{{userguide}}</span>
+                      </a>
+                    </td>
+                    {{/if}}
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding: 0px 40px">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                  <tr>
+                    {{#if userguideval1}}
+
+                    <td style="width: 50%; padding: 5px">
+                      <a
+                        href="{{userguideval1}}"
+                        target="_blank"
+                        style="
+                          display: flex;
+                          align-items: center;
+                          padding: 8px 12px;
+                          background-color: #f8f8f8;
+
+                          text-decoration: none;
+
+                          color: #53565a;
+                          font-weight: bold;
+                          border-radius: 3px;
+                        "
+                      >
+                        <img
+                          src="https://schinternalstorage.blob.core.windows.net/schsupplier/yasref-dev/templates/vendor-management/dev/user-guide-icon.png"
+                          alt="Guide Icon"
+                          width="24"
+                          style="margin-right: 10px"
+                        />
+                        <span>{{userguide1}}</span>
+                      </a>
+                    </td>
+                    {{/if}} {{#if userguideval2}}
+                    <td style="width: 50%; padding: 5px">
+                      <a
+                        href="{{userguideval2}}"
+                        target="_blank"
+                        style="
+                          display: flex;
+                          align-items: center;
+                          padding: 8px 12px;
+                          background-color: #f8f8f8;
+                          font-weight: bold;
+                          text-decoration: none;
+
+                          color: #53565a;
+
+                          border-radius: 3px;
+                        "
+                      >
+                        <img
+                          src="https://schinternalstorage.blob.core.windows.net/schsupplier/yasref-dev/templates/vendor-management/dev/user-guide-icon.png"
+                          alt="Guide Icon"
+                          width="24"
+                          style="margin-right: 10px"
+                        />
+                        <span>{{userguide2}}</span>
+                      </a>
+                    </td>
+                    {{/if}}
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td align="left" style="padding: 0px 40px">
+                <table cellpadding="20" cellspacing="0" border="0" width="310">
+                  <tr>
+                    {{#if userguide4}}
+                    <td style="width: 50%; padding: 5px">
+                      <a
+                        href="{{userguide4}}"
+                        target="_blank"
+                        style="
+                          display: flex;
+                          align-items: center;
+                          padding: 8px 12px;
+                          background-color: #f8f8f8;
+                          font-weight: bold;
+                          text-decoration: none;
+                          text-align: center;
+                          color: #53565a;
+
+                          border-radius: 3px;
+                        "
+                      >
+                        <img
+                          src="https://schinternalstorage.blob.core.windows.net/schsupplier/yasref-dev/templates/vendor-management/dev/user-guide-icon.png"
+                          alt="Guide Icon"
+                          width="24"
+                          style="margin-right: 10px"
+                        />
+                        <span>{{userGuideText4}}</span>
+                      </a>
+                    </td>
+                    {{/if}}
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding: 0px 40px">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                  <tr>
+                    {{#if userguide5}}
+
+                    <td style="width: 50%; padding: 5px">
+                      <a
+                        href="{{userguide5}}"
+                        target="_blank"
+                        style="
+                          display: flex;
+                          align-items: center;
+                          padding: 8px 12px;
+                          background-color: #f8f8f8;
+                          font-weight: bold;
+                          text-decoration: none;
+
+                          color: #53565a;
+
+                          border-radius: 3px;
+                        "
+                      >
+                        <img
+                          src="https://schinternalstorage.blob.core.windows.net/schsupplier/yasref-dev/templates/vendor-management/dev/user-guide-icon.png"
+                          alt="Guide Icon"
+                          width="24"
+                          style="margin-right: 10px"
+                        />
+                        <span>{{userGuideText5}}</span>
+                      </a>
+                    </td>
+                    {{/if}} {{#if userguide6}}
+                    <td style="width: 50%; padding: 5px">
+                      <a
+                        href="{{userguide6}}"
+                        target="_blank"
+                        style="
+                          display: flex;
+                          align-items: center;
+                          padding: 8px 12px;
+                          background-color: #f8f8f8;
+                          font-weight: bold;
+                          text-decoration: none;
+
+                          color: #53565a;
+
+                          border-radius: 3px;
+                        "
+                      >
+                        <img
+                          src="https://schinternalstorage.blob.core.windows.net/schsupplier/yasref-dev/templates/vendor-management/dev/user-guide-icon.png"
+                          alt="Guide Icon"
+                          width="24"
+                          style="margin-right: 10px"
+                        />
+                        <span>{{userGuideText6}}</span>
+                      </a>
+                    </td>
+                    {{/if}}
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td align="left" style="padding: 0px 40px">
+                <table cellpadding="20" cellspacing="0" border="0" width="310">
+                  <tr>
+                    {{#if videoLink}}
+                    <td style="width: 50%; padding: 5px">
+                      <a
+                        href="{{videoLink}}"
+                        target="_blank"
+                        style="
+                          display: flex;
+                          align-items: center;
+                          padding: 8px 12px;
+                          background-color: #f8f8f8;
+                          font-weight: bold;
+                          text-decoration: none;
+                          text-align: center;
+                          color: #53565a;
+
+                          border-radius: 3px;
+                        "
+                      >
+                        <img
+                          src="https://schinternalstorage.blob.core.windows.net/schsupplier/yasref-dev/templates/vendor-management/dev/videoIcon.png"
+                          alt="Guide Icon"
+                          width="24"
+                          style="margin-right: 10px"
+                        />
+                        <span>{{videoText}}</span>
+                      </a>
+                    </td>
+                    {{/if}}
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding: 10px 40px 20px">
+                {{#if heading3 }}
+                <p style="color: #0066cc; font-weight: bold; font-size: 16px">
+                  {{heading3}}
+                </p>
+                {{/if}} {{#if emailBody7 }}
+                <p>
+                  {{emailBody7}}{{#if strongVlaue7}}<strong>
+                    {{strongVlaue7}}</strong
+                  >{{/if}} {{#if emailBody7_1}}{{emailBody7_1}}{{/if}} {{#if
+                  strongVlaue7_1}}<strong> {{strongVlaue7_1}}</strong
+                  >{{/if}}{{#if emailBody7_2}}{{emailBody7_2}}{{/if}} {{#if
+                  emailBody7_3}}{{emailBody7_3}}{{/if}} {{#if
+                  strongVlaue7_3}}<strong> {{strongVlaue7_3}}</strong>{{/if}}
+                  {{#if emailBody7_4}}{{emailBody7_4}}{{/if}} {{#if
+                  strongVlaue7_4}}<strong> {{strongVlaue7_4}}</strong>{{/if}}
+                  {{#if emailBody7_5}}{{emailBody7_5}}{{/if}} {{#if
+                  strongVlaue7_5}}<strong> {{strongVlaue7_5}}</strong>{{/if}}
+                </p>
+                {{/if}} {{#if heading4 }}
+                <p style="color: #0066cc; font-weight: bold; font-size: 16px">
+                  {{heading4}}
+                </p>
+                {{/if}} {{#if emailBody8 }}
+                <p>
+                  {{emailBody8}}{{#if strongVlaue8}}<strong>
+                    {{strongVlaue8}}</strong
+                  >{{/if}} {{#if emailBody8_1}}{{emailBody8_1}}{{/if}} {{#if
+                  strongVlaue8_1}}<strong> {{strongVlaue8_1}}</strong
+                  >{{/if}}{{#if emailBody8_2}}{{emailBody8_2}}{{/if}} {{#if
+                  emailBody8_3}}{{emailBody8_3}}{{/if}} {{#if
+                  strongVlaue8_3}}<strong> {{strongVlaue8_3}}</strong>{{/if}}
+                  {{#if emailBody8_4}}{{emailBody8_4}}{{/if}} {{#if
+                  strongVlaue8_4}}<strong> {{strongVlaue8_4}}</strong>{{/if}}
+                  {{#if emailBody8_5}}{{emailBody8_5}}{{/if}} {{#if
+                  strongVlaue8_5}}<strong> {{strongVlaue8_5}}</strong>{{/if}}
+                </p>
+                {{/if}} {{#if heading5 }}
+                <p style="color: #0066cc; font-weight: bold; font-size: 16px">
+                  {{heading5}}
+                </p>
+                {{/if}} {{#if emailBody9 }}
+                <p>
+                  {{emailBody9}}{{#if strongVlaue9}}<strong>
+                    {{strongVlaue9}}</strong
+                  >{{/if}} {{#if emailBody9_1}}{{emailBody9_1}}{{/if}} {{#if
+                  strongVlaue9_1}}<strong> {{strongVlaue9_1}}</strong
+                  >{{/if}}{{#if emailBody9_2}}{{emailBody9_2}}{{/if}} {{#if
+                  emailBody9_3}}{{emailBody9_3}}{{/if}} {{#if
+                  strongVlaue9_3}}<strong> {{strongVlaue9_3}}</strong>{{/if}}
+                  {{#if emailBody9_4}}{{emailBody9_4}}{{/if}} {{#if
+                  strongVlaue9_4}}<strong> {{strongVlaue9_4}}</strong>{{/if}}
+                  {{#if emailBody9_5}}{{emailBody9_5}}{{/if}} {{#if
+                  strongVlaue9_5}}<strong> {{strongVlaue9_5}}</strong>{{/if}}
+                </p>
+                {{/if}} {{#if heading6 }}
+                <p style="color: #0066cc; font-weight: bold; font-size: 16px">
+                  {{heading6}}
+                </p>
+                {{/if}} {{#if emailBody10 }}
+                <p>
+                  {{emailBody10}}{{#if strongVlaue10}}<strong>
+                    {{strongVlaue10}}</strong
+                  >{{/if}} {{#if emailBody10_1}}{{emailBody10_1}}{{/if}} {{#if
+                  strongVlaue10_1}}<strong> {{strongVlaue10_1}}</strong
+                  >{{/if}}{{#if emailBody10_2}}{{emailBody10_2}}{{/if}} {{#if
+                  emailBody10_3}}{{emailBody10_3}}{{/if}} {{#if
+                  strongVlaue10_3}}<strong> {{strongVlaue10_3}}</strong>{{/if}}
+                  {{#if emailBody10_4}}{{emailBody10_4}}{{/if}} {{#if
+                  strongVlaue10_4}}<strong> {{strongVlaue10_4}}</strong>{{/if}}
+                  {{#if emailBody10_5}}{{emailBody10_5}}{{/if}} {{#if
+                  strongVlaue10_5}}<strong> {{strongVlaue10_5}}</strong>{{/if}}
+                </p>
+                {{/if}} {{#if emailBody11 }}
+                <p>
+                  {{emailBody11}}{{#if strongVlaue11}}<strong>
+                    {{strongVlaue11}}</strong
+                  >{{/if}} {{#if emailBody11_1}}{{emailBody11_1}}{{/if}} {{#if
+                  strongVlaue11_1}}<strong> {{strongVlaue11_1}}</strong
+                  >{{/if}}{{#if emailBody11_2}}{{emailBody11_2}}{{/if}} {{#if
+                  emailBody11_3}}{{emailBody11_3}}{{/if}} {{#if
+                  strongVlaue11_3}}<strong> {{strongVlaue11_3}}</strong>{{/if}}
+                  {{#if emailBody11_4}}{{emailBody11_4}}{{/if}} {{#if
+                  strongVlaue11_4}}<strong> {{strongVlaue11_4}}</strong>{{/if}}
+                  {{#if emailBody11_5}}{{emailBody11_5}}{{/if}} {{#if
+                  strongVlaue11_5}}<strong> {{strongVlaue11_5}}</strong>{{/if}}
+                </p>
+                {{/if}} {{#if heading8 }}
+                <p style="color: #0066cc; font-weight: bold; font-size: 16px">
+                  {{heading8}}
+                </p>
+                {{/if}} {{#if emailBody12 }}
+                <p>
+                  {{emailBody12}}{{#if strongVlaue12}}<strong>
+                    {{strongVlaue12}}</strong
+                  >{{/if}} {{#if emailBody12_1}}{{emailBody12_1}}{{/if}} {{#if
+                  strongVlaue12_1}}<strong> {{strongVlaue12_1}}</strong
+                  >{{/if}}{{#if emailBody12_2}}{{emailBody12_2}}{{/if}} {{#if
+                  emailBody12_3}}{{emailBody12_3}}{{/if}} {{#if
+                  strongVlaue12_3}}<strong> {{strongVlaue12_3}}</strong>{{/if}}
+                  {{#if emailBody12_4}}{{emailBody12_4}}{{/if}} {{#if
+                  strongVlaue12_4}}<strong> {{strongVlaue12_4}}</strong>{{/if}}
+                  {{#if emailBody12_5}}{{emailBody12_5}}{{/if}} {{#if
+                  strongVlaue12_5}}<strong> {{strongVlaue12_5}}</strong>{{/if}}
+                </p>
+                {{/if}} {{#if heading9 }}
+                <p style="color: #0066cc; font-weight: bold; font-size: 16px">
+                  {{heading9}}
+                </p>
+                {{/if}} {{#if emailBody13 }}
+                <p>
+                  {{emailBody13}}{{#if strongVlaue13}}<strong>
+                    {{strongVlaue13}}</strong
+                  >{{/if}} {{#if emailBody13_1}}{{emailBody13_1}}{{/if}} {{#if
+                  strongVlaue13_1}}<strong> {{strongVlaue13_1}}</strong
+                  >{{/if}}{{#if emailBody13_2}}{{emailBody13_2}}{{/if}} {{#if
+                  emailBody13_3}}{{emailBody13_3}}{{/if}} {{#if
+                  strongVlaue13_3}}<strong> {{strongVlaue13_3}}</strong>{{/if}}
+                  {{#if emailBody13_4}}{{emailBody13_4}}{{/if}} {{#if
+                  strongVlaue13_4}}<strong> {{strongVlaue13_4}}</strong>{{/if}}
+                  {{#if emailBody13_5}}{{emailBody13_5}}{{/if}} {{#if
+                  strongVlaue13_5}}<strong> {{strongVlaue13_5}}</strong>{{/if}}
+                </p>
+                {{/if}}
+                {{/if}} {{#if emailBody13 }}
+                <p>
+                  {{emailBody13}}{{#if strongVlaue13}}<strong>
+                    {{strongVlaue13}}</strong
+                  >{{/if}} {{#if emailBody13_1}}{{emailBody13_1}}{{/if}} {{#if
+                  strongVlaue13_1}}<strong> {{strongVlaue13_1}}</strong
+                  >{{/if}}{{#if emailBody13_2}}{{emailBody13_2}}{{/if}} {{#if
+                  emailBody13_3}}{{emailBody13_3}}{{/if}} {{#if
+                  strongVlaue13_3}}<strong> {{strongVlaue13_3}}</strong>{{/if}}
+                  {{#if emailBody13_4}}{{emailBody13_4}}{{/if}} {{#if
+                  strongVlaue13_4}}<strong> {{strongVlaue13_4}}</strong>{{/if}}
+                  {{#if emailBody13_5}}{{emailBody13_5}}{{/if}} {{#if
+                  strongVlaue13_5}}<strong> {{strongVlaue13_5}}</strong>{{/if}}
+                </p>
+                {{/if}}
+                <!-- sincere footer -->
+                <p>
+                  {{#if footer}} <strong>{{footer}}</strong><br />{{/if}} {{#if
+                  footer1}}{{footer1}}<br />{{/if}} {{#if footer2}}
+                  {{footer2}}<br />{{/if}} {{#if footer3}} {{footer3}}<br />{{/if}}
+                  {{#if footer4}} <strong>{{footer4}}</strong><br />{{/if}}
+                  {{#if footer5}} <strong>{{footer5}}</strong><br />{{/if}}
+                  {{#if footer6}} <strong>{{footer6}}</strong><br />{{/if}}
+                  {{#if footer7}} {{footer7}}<br />{{/if}} {{#if remarks}}
+                  {{remarks}}{{/if}}
+                </p>
+              </td>
+            </tr>
+            <!-- Footer -->
+            <tr>
+              <td
+                style="
+                  background-image: url(&quot;https://schinternalstorage.blob.core.windows.net/schsupplier/yasref-dev/templates/vendor-management/dev/border.png&quot;);
+                  background-repeat: no-repeat;
+                  background-position: center;
+                  background-size: cover;
+                  height: 45px;
+                  text-align: center;
+                  vertical-align: middle;
+                  color: white;
+                  font-size: 16px;
+
+                  font-weight: bold;
+                "
+              >
+                {{#if footer8}} {{footer8}}{{/if}}
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
